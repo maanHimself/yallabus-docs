@@ -1,0 +1,15 @@
+{
+  "title": "مركز المساعدة",
+  "pages": [
+    "getting-started",
+    "trips",
+    "bookings",
+    "drivers",
+    "buses",
+    "routes",
+    "finance",
+    "reports",
+    "settings",
+    "help"
+  ]
+}

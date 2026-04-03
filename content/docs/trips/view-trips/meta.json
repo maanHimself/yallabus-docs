@@ -1,0 +1,4 @@
+{
+  "title": "عرض الرحلات",
+  "pages": ["today-trips", "search-trip", "trip-statuses", "weekly-monthly-view"]
+}

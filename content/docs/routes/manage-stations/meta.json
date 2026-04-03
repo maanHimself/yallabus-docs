@@ -1,0 +1,4 @@
+{
+  "title": "إدارة المحطات",
+  "pages": ["add-station", "set-station-location", "edit-delete-station"]
+}

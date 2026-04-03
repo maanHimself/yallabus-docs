@@ -1,0 +1,4 @@
+{
+  "title": "تتبع الحافلات",
+  "pages": ["current-location", "movement-history", "bus-not-on-map"]
+}

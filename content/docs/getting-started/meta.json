@@ -1,0 +1,6 @@
+{
+  "title": "البداية",
+  "icon": "Rocket",
+  "defaultOpen": true,
+  "pages": ["welcome", "login", "tour", "first-steps"]
+}

@@ -1,0 +1,4 @@
+{
+  "title": "إدارة السائقين",
+  "pages": ["add-driver", "edit-driver", "suspend-delete-driver", "driver-required-data"]
+}

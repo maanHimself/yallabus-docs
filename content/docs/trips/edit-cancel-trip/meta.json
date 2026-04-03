@@ -1,0 +1,4 @@
+{
+  "title": "تعديل وإلغاء رحلة",
+  "pages": ["edit-trip", "cancel-trip", "cancel-effect-bookings", "postpone-trip"]
+}

@@ -1,0 +1,4 @@
+{
+  "title": "المصروفات",
+  "pages": ["add-expense", "expense-report", "categorize-expenses"]
+}

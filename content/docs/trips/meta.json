@@ -1,0 +1,5 @@
+{
+  "title": "الرحلات",
+  "icon": "Bus",
+  "pages": ["view-trips", "create-trip", "edit-cancel-trip", "assign-driver-bus", "track-trip"]
+}

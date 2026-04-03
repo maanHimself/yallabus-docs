@@ -1,0 +1,5 @@
+{
+  "title": "الخطوط والمحطات",
+  "icon": "Route",
+  "pages": ["manage-routes", "manage-stations"]
+}

@@ -1,0 +1,5 @@
+{
+  "title": "التقارير",
+  "icon": "BarChart3",
+  "pages": ["ready-reports", "custom-reports", "export-print"]
+}

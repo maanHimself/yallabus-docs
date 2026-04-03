@@ -1,0 +1,5 @@
+{
+  "title": "المساعدة",
+  "icon": "HelpCircle",
+  "pages": ["common-issues", "videos", "faq", "contact"]
+}

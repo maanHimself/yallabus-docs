@@ -1,0 +1,4 @@
+{
+  "title": "إدارة المستخدمين والصلاحيات",
+  "pages": ["add-employee", "available-permissions", "set-permissions", "delete-suspend-user"]
+}

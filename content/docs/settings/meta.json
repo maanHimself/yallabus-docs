@@ -1,0 +1,5 @@
+{
+  "title": "الإعدادات",
+  "icon": "Settings",
+  "pages": ["my-account", "company-settings", "users-permissions", "notifications"]
+}

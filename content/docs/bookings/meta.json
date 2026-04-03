@@ -1,0 +1,5 @@
+{
+  "title": "الحجوزات والتذاكر",
+  "icon": "Ticket",
+  "pages": ["new-booking", "view-bookings", "edit-cancel-booking", "ticket-prices"]
+}

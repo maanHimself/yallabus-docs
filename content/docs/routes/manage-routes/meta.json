@@ -1,0 +1,4 @@
+{
+  "title": "إدارة الخطوط",
+  "pages": ["add-route", "edit-route-stops", "set-distance-time", "suspend-route"]
+}

@@ -1,0 +1,4 @@
+{
+  "title": "إنشاء رحلة جديدة",
+  "pages": ["add-new-trip", "choose-route-stations", "set-date-time", "recurring-trips"]
+}

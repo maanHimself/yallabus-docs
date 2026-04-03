@@ -1,0 +1,4 @@
+{
+  "title": "تعديل وإلغاء حجز",
+  "pages": ["edit-booking", "cancel-booking", "transfer-passenger", "refund-passenger"]
+}

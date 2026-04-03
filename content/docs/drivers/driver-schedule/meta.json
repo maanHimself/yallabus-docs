@@ -1,0 +1,4 @@
+{
+  "title": "جدول السائقين",
+  "pages": ["view-driver-schedule", "available-today", "distribute-shifts"]
+}

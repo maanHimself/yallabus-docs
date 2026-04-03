@@ -1,0 +1,4 @@
+{
+  "title": "إدارة الأسطول",
+  "pages": ["add-bus", "edit-bus", "upload-bus-docs", "out-of-service"]
+}

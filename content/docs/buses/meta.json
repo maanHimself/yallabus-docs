@@ -1,0 +1,5 @@
+{
+  "title": "الحافلات",
+  "icon": "Bus",
+  "pages": ["fleet-management", "maintenance", "bus-tracking"]
+}

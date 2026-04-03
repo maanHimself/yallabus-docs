@@ -1,0 +1,4 @@
+{
+  "title": "حجز جديد",
+  "pages": ["book-passenger", "book-group", "choose-seat", "print-send-ticket"]
+}
